@@ -1,0 +1,10 @@
+inputs,median_error_LS_pct,median_error_CP_pct
+All 34 inputs,2.07,2.36
+No beam stirrups,2.12,2.38
+No loads,2.22,2.44
+No materials,3.88,3.77
+No column stirrups,5.76,7.37
+No longitudinal bars,7.69,7.15
+No geometry,8.21,8.23
+Mechanical ratio,2.06,2.5
+Volumetric ratio,2.37,2.58

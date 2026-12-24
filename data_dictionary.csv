@@ -1,0 +1,227 @@
+file,column,unit,description
+population_frames.csv,frame_id,-,Frame identifier; links all files
+population_frames.csv,set,-,"training (20,432 frames) or test (8,768 frames)"
+population_frames.csv,n_stories,-,Number of stories. Model input 1 of 34
+population_frames.csv,n_bays,-,Number of bays. Model input 2 of 34
+population_frames.csv,span_mean_m,m,Mean span length. Model input 3 of 34
+population_frames.csv,span_max_m,m,Largest span length. Model input 4 of 34
+population_frames.csv,span_min_m,m,Smallest span length. Model input 5 of 34
+population_frames.csv,story_height_first_m,m,Height of the first story. Model input 6 of 34
+population_frames.csv,story_height_typical_m,m,Height of the other stories. Model input 7 of 34
+population_frames.csv,column_width_m,m,Side of the square column section (one section per frame). Model input 8 of 34
+population_frames.csv,beam_width_m,m,Beam width (one section per frame). Model input 9 of 34
+population_frames.csv,beam_depth_m,m,Beam depth. Model input 10 of 34
+population_frames.csv,cover_m,m,Clear cover. Model input 11 of 34
+population_frames.csv,fck_kPa,kPa,Characteristic concrete strength. Model input 12 of 34
+population_frames.csv,fyk_MPa,MPa,Characteristic yield strength of the reinforcing steel. Model input 13 of 34
+population_frames.csv,fsu_MPa,MPa,Tensile strength of the reinforcing steel. Model input 14 of 34
+population_frames.csv,eps_sy,-,Yield strain of the reinforcing steel. Model input 15 of 34
+population_frames.csv,steel_hardening_ratio,-,Strain-hardening ratio of the steel model. Model input 16 of 34
+population_frames.csv,beam_dead_load_kN_m,kN/m,Dead load on the beams. Model input 17 of 34
+population_frames.csv,beam_live_load_kN_m,kN/m,Live load on the beams. Model input 18 of 34
+population_frames.csv,frame_width_m,m,Total width of the frame (number of bays x mean span). Model input 19 of 34
+population_frames.csv,column_gravity_force_kN,kN,"Estimated gravity axial force of an interior first-story column, used to size the column. Model input 20 of 34"
+population_frames.csv,axial_load_ratio,-,"Gravity axial-load ratio, column_gravity_force / (column_width^2 x fck). Model input 21 of 34"
+population_frames.csv,column_long_ratio,-,Longitudinal reinforcement ratio of the columns. Model input 22 of 34
+population_frames.csv,column_bar_diameter_m,m,Diameter of the column longitudinal bars. Model input 23 of 34
+population_frames.csv,column_bars_per_face,-,Number of longitudinal bars on each column face. Model input 24 of 34
+population_frames.csv,beam_top_ratio,-,Top longitudinal reinforcement ratio of the beams. Model input 25 of 34
+population_frames.csv,beam_bottom_ratio,-,Bottom longitudinal reinforcement ratio of the beams. Model input 26 of 34
+population_frames.csv,beam_bar_diameter_m,m,Diameter of the beam longitudinal bars. Model input 27 of 34
+population_frames.csv,beam_top_bars,-,Number of top bars of the beams. Model input 28 of 34
+population_frames.csv,beam_bottom_bars,-,Number of bottom bars of the beams. Model input 29 of 34
+population_frames.csv,column_stirrup_diameter_m,m,Diameter of the column stirrups. Model input 30 of 34
+population_frames.csv,column_stirrup_spacing_m,m,Spacing of the column stirrups. Model input 31 of 34
+population_frames.csv,column_stirrup_legs,-,Number of stirrup legs in each direction of the column (2: perimeter hoop only; 3-4: with cross-ties). Model input 32 of 34
+population_frames.csv,beam_stirrup_diameter_m,m,Diameter of the beam stirrups (two legs). Model input 33 of 34
+population_frames.csv,beam_stirrup_spacing_m,m,Spacing of the beam stirrups. Model input 34 of 34
+population_frames.csv,height_total_m,m,Total height of the frame; roof displacement = drift ratio x height
+population_frames.csv,mass_total_t,t,Total seismic mass
+population_frames.csv,T1_s,s,First-mode period after the gravity analysis
+population_frames.csv,Gamma1,-,First-mode participation factor (mode normalized at the roof)
+population_frames.csv,mass_participation,-,Effective mass ratio of the first mode
+population_frames.csv,Vy_kN,kN,Base shear at yield of the bilinearized pushover curve
+population_frames.csv,drift_y,-,Roof drift ratio at yield of the bilinearized pushover curve
+population_frames.csv,Vmax_kN,kN,Largest base shear of the analysis; it is the peak only if peak_passed = 1
+population_frames.csv,peak_passed,0/1,1 if the base shear fell below 0.98 Vmax after the peak
+population_frames.csv,drift_IO_b,-,"Roof drift ratio at which the first beam reaches the Immediate Occupancy (IO) strain limit; if censored_IO_b = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_IO_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_LS_b,-,"Roof drift ratio at which the first beam reaches the Life Safety (LS) strain limit; if censored_LS_b = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_LS_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_CP_b,-,"Roof drift ratio at which the first beam reaches the Collapse Prevention (CP) strain limit; if censored_CP_b = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_CP_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_IO_c,-,"Roof drift ratio at which the first column reaches the Immediate Occupancy (IO) strain limit; if censored_IO_c = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_IO_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_LS_c,-,"Roof drift ratio at which the first column reaches the Life Safety (LS) strain limit; if censored_LS_c = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_LS_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_CP_c,-,"Roof drift ratio at which the first column reaches the Collapse Prevention (CP) strain limit; if censored_CP_c = 1, the last observed drift ratio (lower bound)"
+population_frames.csv,censored_CP_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+population_frames.csv,drift_V_b,-,Roof drift ratio at which the first beam reaches its shear capacity (code rule); lower bound if censored_V_b = 1
+population_frames.csv,censored_V_b,0/1,0: capacity reached; 1: not reached
+population_frames.csv,drift_V_c,-,"Roof drift ratio at which the first column reaches its shear capacity (code rule, Sect. 2.5 of the article); lower bound if censored_V_c = 1"
+population_frames.csv,censored_V_c,0/1,0: capacity reached; 1: not reached
+population_frames.csv,VVr_at_LS_b,-,Largest beam shear-to-capacity ratio up to the first beam LS limit
+population_frames.csv,drift_first_rupture,-,Roof drift ratio at the first bar fracture; empty if no bar fractured
+population_frames.csv,end_of_analysis,-,"How the observation ended: first_bar_rupture; near_bar_rupture (steel strain at least 0.9 of the fracture strain at the last step); numerical_before_peak, equilibrium_check, convergence_loss (numerical termination); post_peak_0.8Vmax (stop criterion)"
+population_cv_predictions.csv,frame_id,-,Training frame
+population_cv_predictions.csv,fold,-,Fold (0-4) of the five-fold cross-validation
+population_cv_predictions.csv,<model>_<target>,as target,"Prediction for the left-out fold by ridge regression (ridge), random forest (random_forest) or CatBoost (catboost); targets as in population_frames.csv. Empty where the target is not defined for the frame (limit not reached; peak not passed for Vy, drift_y and Vmax)"
+test_predictions.csv,frame_id,-,Test frame
+test_predictions.csv,pred_T1_s,s,CatBoost prediction of T1_s
+test_predictions.csv,pred_Vy_kN,kN,CatBoost prediction of Vy_kN
+test_predictions.csv,pred_drift_y,-,CatBoost prediction of drift_y
+test_predictions.csv,pred_Vmax_kN,kN,CatBoost prediction of Vmax_kN
+test_predictions.csv,pred_drift_IO_b,-,CatBoost prediction of drift_IO_b
+test_predictions.csv,pred_drift_LS_b,-,CatBoost prediction of drift_LS_b
+test_predictions.csv,pred_drift_CP_b,-,CatBoost prediction of drift_CP_b
+test_predictions.csv,pred_drift_IO_c,-,CatBoost prediction of drift_IO_c
+test_predictions.csv,pred_drift_LS_c,-,CatBoost prediction of drift_LS_c
+test_predictions.csv,pred_drift_CP_c,-,CatBoost prediction of drift_CP_c
+test_predictions.csv,pred_VVr_at_LS_b,-,CatBoost prediction of VVr_at_LS_b
+test_predictions.csv,pred_Gamma1,-,CatBoost prediction of Gamma1
+test_predictions.csv,pred_mass_participation,-,CatBoost prediction of mass_participation
+test_curves_analyzed.csv,frame_id,-,Test frame
+test_curves_analyzed.csv,V_0.0005 ... V_0.0800,kN,Analyzed base shear at 160 roof drift ratios (0.0005 to 0.08); empty beyond the end of the analysis
+test_curves_predicted.csv,frame_id,-,Test frame
+test_curves_predicted.csv,V_0.0005 ... V_0.0800,kN,"Predicted base shear at the same drift ratios, up to the first bar fracture of the analysis"
+new_frames_inputs.csv,frame_id,-,New frame; not part of the population
+new_frames_inputs.csv,n_stories,-,Number of stories
+new_frames_inputs.csv,n_bays,-,Number of bays
+new_frames_inputs.csv,span_mean_m,m,Mean span length
+new_frames_inputs.csv,span_max_m,m,Largest span length
+new_frames_inputs.csv,span_min_m,m,Smallest span length
+new_frames_inputs.csv,story_height_first_m,m,Height of the first story
+new_frames_inputs.csv,story_height_typical_m,m,Height of the other stories
+new_frames_inputs.csv,column_width_m,m,Side of the square column section (one section per frame)
+new_frames_inputs.csv,beam_width_m,m,Beam width (one section per frame)
+new_frames_inputs.csv,beam_depth_m,m,Beam depth
+new_frames_inputs.csv,cover_m,m,Clear cover
+new_frames_inputs.csv,fck_kPa,kPa,Characteristic concrete strength
+new_frames_inputs.csv,fyk_MPa,MPa,Characteristic yield strength of the reinforcing steel
+new_frames_inputs.csv,fsu_MPa,MPa,Tensile strength of the reinforcing steel
+new_frames_inputs.csv,eps_sy,-,Yield strain of the reinforcing steel
+new_frames_inputs.csv,steel_hardening_ratio,-,Strain-hardening ratio of the steel model
+new_frames_inputs.csv,beam_dead_load_kN_m,kN/m,Dead load on the beams
+new_frames_inputs.csv,beam_live_load_kN_m,kN/m,Live load on the beams
+new_frames_inputs.csv,frame_width_m,m,Total width of the frame (number of bays x mean span)
+new_frames_inputs.csv,column_gravity_force_kN,kN,"Estimated gravity axial force of an interior first-story column, used to size the column"
+new_frames_inputs.csv,axial_load_ratio,-,"Gravity axial-load ratio, column_gravity_force / (column_width^2 x fck)"
+new_frames_inputs.csv,column_long_ratio,-,Longitudinal reinforcement ratio of the columns
+new_frames_inputs.csv,column_bar_diameter_m,m,Diameter of the column longitudinal bars
+new_frames_inputs.csv,column_bars_per_face,-,Number of longitudinal bars on each column face
+new_frames_inputs.csv,beam_top_ratio,-,Top longitudinal reinforcement ratio of the beams
+new_frames_inputs.csv,beam_bottom_ratio,-,Bottom longitudinal reinforcement ratio of the beams
+new_frames_inputs.csv,beam_bar_diameter_m,m,Diameter of the beam longitudinal bars
+new_frames_inputs.csv,beam_top_bars,-,Number of top bars of the beams
+new_frames_inputs.csv,beam_bottom_bars,-,Number of bottom bars of the beams
+new_frames_inputs.csv,column_stirrup_diameter_m,m,Diameter of the column stirrups
+new_frames_inputs.csv,column_stirrup_legs,-,Number of stirrup legs in each direction of the column (2: perimeter hoop only; 3-4: with cross-ties). Sampled value; the values analyzed are 2 and 4 in the series stirrup_legs of new_frames_results.csv
+new_frames_inputs.csv,beam_stirrup_diameter_m,m,Diameter of the beam stirrups (two legs)
+new_frames_inputs.csv,beam_stirrup_spacing_m,m,Spacing of the beam stirrups
+new_frames_inputs.csv,bay_lengths_m,m,"Length of every bay, from left to right"
+new_frames_inputs.csv,in_response_history,0/1,1 for the 40 frames of response_history_results.csv
+new_frames_results.csv,frame_id,-,New frame
+new_frames_results.csv,series,-,"five_spacings: 200 frames at 50, 100, 120, 150 and 200 mm; every_10_mm: the remaining spacings of 50 of these frames; stirrup_legs: 50 frames with two and four legs at 50 and 200 mm"
+new_frames_results.csv,stirrup_spacing_mm,mm,Column stirrup spacing of the analysis
+new_frames_results.csv,stirrup_legs,-,Column stirrup legs in the plane of the frame
+new_frames_results.csv,height_total_m,m,Total height
+new_frames_results.csv,T1_s,s,First-mode period
+new_frames_results.csv,Vmax_kN,kN,Largest base shear
+new_frames_results.csv,peak_passed,0/1,1 if the curve passed its peak
+new_frames_results.csv,drift_IO_b,-,"Roof drift ratio at which the first beam reaches the Immediate Occupancy (IO) strain limit; if censored_IO_b = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_IO_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,drift_LS_b,-,"Roof drift ratio at which the first beam reaches the Life Safety (LS) strain limit; if censored_LS_b = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_LS_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,drift_CP_b,-,"Roof drift ratio at which the first beam reaches the Collapse Prevention (CP) strain limit; if censored_CP_b = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_CP_b,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,drift_IO_c,-,"Roof drift ratio at which the first column reaches the Immediate Occupancy (IO) strain limit; if censored_IO_c = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_IO_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,drift_LS_c,-,"Roof drift ratio at which the first column reaches the Life Safety (LS) strain limit; if censored_LS_c = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_LS_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,drift_CP_c,-,"Roof drift ratio at which the first column reaches the Collapse Prevention (CP) strain limit; if censored_CP_c = 1, the last observed drift ratio (lower bound)"
+new_frames_results.csv,censored_CP_c,0/1,0: limit reached; 1: not reached before the first bar fracture or the end of the analysis
+new_frames_results.csv,"element_LS_c, element_CP_c",-,"Number of the column that first reaches the limit (story by story from the ground, left to right)"
+new_frames_results.csv,"end_LS_c, end_CP_c",-,"Column end: I bottom, J top"
+new_frames_results.csv,"governing_LS_c, governing_CP_c",-,Material whose strain limit is reached first
+new_frames_results.csv,drift_V_c_code_rule,-,Roof drift ratio at which the first column reaches its shear capacity with the code rule for the concrete contribution Vc; lower bound if censored_V_c_code_rule = 1
+new_frames_results.csv,censored_V_c_code_rule,0/1,0: capacity reached; 1: not reached
+new_frames_results.csv,drift_V_c_Vc_retained,-,Roof drift ratio at which the first column reaches its shear capacity with Vc retained in all columns; lower bound if censored_V_c_Vc_retained = 1
+new_frames_results.csv,censored_V_c_Vc_retained,0/1,0: capacity reached; 1: not reached
+new_frames_results.csv,drift_V_c_Vc_omitted,-,Roof drift ratio at which the first column reaches its shear capacity with Vc omitted in all columns; lower bound if censored_V_c_Vc_omitted = 1
+new_frames_results.csv,censored_V_c_Vc_omitted,0/1,0: capacity reached; 1: not reached
+new_frames_results.csv,omega_we,-,Mechanical ratio of the effective confinement of the columns
+new_frames_results.csv,fcc_MPa,MPa,Confined concrete strength of the columns
+new_frames_results.csv,eps_cu,-,Ultimate strain of the confined concrete
+new_frames_results.csv,eps_c_LS,-,Concrete strain limit for LS (Eq. 1)
+new_frames_results.csv,eps_c_CP,-,Concrete strain limit for CP (Eq. 1)
+new_frames_results.csv,drift_end_of_observation,-,Roof drift ratio up to which the results are used (first bar fracture or last valid step)
+new_frames_results.csv,end_of_analysis,-,As in population_frames.csv
+new_frames_curves.csv,frame_id,-,New frame
+new_frames_curves.csv,stirrup_spacing_mm,mm,Column stirrup spacing
+new_frames_curves.csv,V_0.0005 ... V_0.0800,kN,"Base shear interpolated at 160 roof drift ratios, given up to the last computed step. The article uses the curves up to drift_end_of_observation in new_frames_results.csv"
+new_frames_predictions.csv,frame_id,-,New frame
+new_frames_predictions.csv,series,-,spacing: 200 frames at every 10 mm from 50 to 200 mm; stirrup_legs: 50 frames with two and four legs at 50 and 200 mm
+new_frames_predictions.csv,stirrup_spacing_mm,mm,Column stirrup spacing
+new_frames_predictions.csv,stirrup_legs,-,Column stirrup legs
+new_frames_predictions.csv,pred_T1_s,s,"CatBoost prediction of T1_s, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_Vy_kN,kN,"CatBoost prediction of Vy_kN, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_y,-,"CatBoost prediction of drift_y, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_Vmax_kN,kN,"CatBoost prediction of Vmax_kN, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_IO_b,-,"CatBoost prediction of drift_IO_b, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_LS_b,-,"CatBoost prediction of drift_LS_b, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_CP_b,-,"CatBoost prediction of drift_CP_b, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_IO_c,-,"CatBoost prediction of drift_IO_c, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_LS_c,-,"CatBoost prediction of drift_LS_c, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_drift_CP_c,-,"CatBoost prediction of drift_CP_c, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_VVr_at_LS_b,-,"CatBoost prediction of VVr_at_LS_b, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_Gamma1,-,"CatBoost prediction of Gamma1, stored before the frames were analyzed"
+new_frames_predictions.csv,pred_mass_participation,-,"CatBoost prediction of mass_participation, stored before the frames were analyzed"
+paired_frames.csv,frame_id,-,Frame of the population
+paired_frames.csv,load_pattern,-,"Lateral forces: first_mode (3,000 frames) or story_masses (1,500 of these frames)"
+paired_frames.csv,"spacing_narrow_mm, spacing_wide_mm",mm,The two column stirrup spacings of the frame
+paired_frames.csv,height_total_m,m,Total height
+paired_frames.csv,"Vmax_narrow_kN, Vmax_wide_kN",kN,Largest base shear with each spacing
+paired_frames.csv,"peak_passed_narrow, peak_passed_wide",0/1,1 if the curve passed its peak
+paired_frames.csv,drift_<limit>_<ab>,-,"Roof drift ratio at which the first column reaches the LS or CP limit. The first letter gives the spacing used for the response and the second the spacing used for the strain limit (N narrow, W wide), as in Eq. 4; lower bound if censored. Mixed combinations are given for first-mode forces only"
+paired_frames.csv,censored_<limit>_<ab>,0/1,0: limit reached; 1: not reached
+response_history_results.csv,combination,-,Earthquake level and site class
+response_history_results.csv,frame_id,-,New frame
+response_history_results.csv,stirrup_spacing_mm,mm,Column stirrup spacing (50 or 200)
+response_history_results.csv,rsn,-,Record sequence number in the NGA-West2 database
+response_history_results.csv,component,-,Horizontal component of the record
+response_history_results.csv,scale_factor,-,Common scale factor of the 11 records for this frame
+response_history_results.csv,end_state,-,completed; numerical_termination; first_bar_rupture
+response_history_results.csv,time_end_s,s,Last computed time
+response_history_results.csv,record_length_s,s,Length of the record
+response_history_results.csv,peak_roof_drift,-,Largest roof drift ratio up to the last computed time
+response_history_results.csv,peak_story_drift,-,Largest story drift ratio
+response_history_results.csv,peak_story,-,Story of the largest story drift
+response_history_results.csv,state_<event>,-,"reached; not_reached; open (the analysis stopped before the outcome was known). Events: first column at the LS or CP strain limit, and first column at its shear capacity (code rule)"
+response_history_results.csv,time_<event>_s,s,Time at which the event occurs
+response_history_example.csv,frame_id,-,Example frame
+response_history_example.csv,stirrup_spacing_mm,mm,Column stirrup spacing
+response_history_example.csv,time_s,s,"Time (record RSN 1111, component H2, DD-1/ZC)"
+response_history_example.csv,roof_displacement_mm,mm,Roof displacement relative to the ground
+response_history_example.csv,base_shear_kN,kN,Base shear
+sdof_results.csv,frame_id,-,Frame of the population
+sdof_results.csv,combination,-,Earthquake level and site class
+sdof_results.csv,scale_factor,-,Common scale factor of the 11 records
+sdof_results.csv,demand_drift,-,Mean roof drift demand of the 11 records
+sdof_results.csv,demand_type,-,determined; lower_bound (the oscillator reached the end of the capacity curve in at least one record); undefined
+sdof_results.csv,"state_LS_c, state_CP_c",-,Demand compared with the analyzed drift capacity: reached; not_reached; open
+sdof_results.csv,predicted_state_LS_c,-,"The same decision with predicted capacity curve, modal properties and drift capacity (test frames only)"
+sdof_results.csv,predicted_state_LS_c_lower_bound,-,The same decision with the lower-bound prediction of the drift capacity (test frames only)
+ground_motion_records.csv,site_class,-,Site class of the set
+ground_motion_records.csv,rsn,-,Record sequence number in the NGA-West2 database
+ground_motion_records.csv,"earthquake, year, station",-,Names as in the database
+ground_motion_records.csv,component,-,Horizontal component used
+ground_motion_records.csv,Mw,-,Moment magnitude
+ground_motion_records.csv,Rrup_km,km,Rupture distance
+ground_motion_records.csv,Vs30_m_s,m/s,Average shear-wave velocity in the upper 30 m
+design_spectra.csv,(all columns),,"Hazard and design-spectrum parameters of the site (Online Resource 1, Table S7a)"
+column_test_pairs_model.csv,"series, narrow_specimen, wide_specimen",-,Specimen names of the PEER structural performance database
+column_test_pairs_model.csv,concrete_strength,-,Normal or high
+column_test_pairs_model.csv,"narrow_spacing_mm, wide_spacing_mm",mm,Stirrup spacing of the two specimens
+column_test_pairs_model.csv,"test_ratio, model_ratio",-,"Drift at 20% loss of resistance, wide divided by narrow spacing; empty if not evaluated"
+column_test_pairs_model.csv,"same_direction, only_spacing_differs",-,Yes or No
+figure_data/*.csv,(all columns),,Plotted values; column names state the quantity and unit. Changes are relative to 50 mm. Figure_4b_model.csv holds the computed curve only; the test curve belongs to its original source

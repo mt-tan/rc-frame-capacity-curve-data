@@ -1,0 +1,22 @@
+series,concrete_strength,narrow_specimen,wide_specimen,narrow_spacing_mm,wide_spacing_mm,test_ratio,model_ratio,same_direction,only_spacing_differs
+Watson and Park,Normal,5,6,81,96,0.72,0.69,Yes,No
+Watson and Park,Normal,8,7,77,96,1.08,1.22,Yes,No
+Watson and Park,Normal,9,7,52,96,0.42,0.57,Yes,Yes
+Watson and Park,Normal,9,8,52,77,0.39,0.47,Yes,No
+Saatcioglu and Ozcebe,Normal,U4,U3,50,75,0.60,1.03,No,Yes
+Saatcioglu and Ozcebe,Normal,U6,U3,65,75,decrease,1.04,No,No
+Saatcioglu and Ozcebe,Normal,U7,U3,65,75,decrease,1.06,No,No
+Bayrak and Sheikh,High,AS-3HT,AS-4HT,90,100,1.44,1.37,Yes,No
+Bayrak and Sheikh,High,AS-6HT,AS-5HT,76,90,0.39,,,No
+Bayrak and Sheikh,High,AS-6HT,AS-7HT,76,94,0.57,0.58,Yes,No
+Bayrak and Sheikh,High,ES-8HT,AS-5HT,70,90,0.87,,,No
+Bayrak and Sheikh,High,ES-8HT,AS-7HT,70,94,1.28,0.82,No,No
+Thomsen and Wallace,High,B3,D2,25.4,38.1,1.10,1.10,Yes,No
+Thomsen and Wallace,High,C3,D1,25.4,31.8,1.37,0.82,No,Yes
+Thomsen and Wallace,High,C3,D2,25.4,38.1,1.15,0.53,No,Yes
+Thomsen and Wallace,High,C3,D3,25.4,44.5,1.03,0.55,No,Yes
+Thomsen and Wallace,High,D1,D2,31.8,38.1,0.84,0.65,Yes,Yes
+Thomsen and Wallace,High,D1,D3,31.8,44.5,0.76,0.67,Yes,Yes
+Paultre and Legeron,High,1006015,10013015,60,130,0.53,0.59,Yes,Yes
+Paultre and Legeron,High,1006025,10013025,60,130,0.40,0.62,Yes,Yes
+Paultre and Legeron,High,1006040,10013040,60,130,0.45,0.58,Yes,Yes

@@ -1,0 +1,17 @@
+limit,quantile,term,change_pct,ci_low_pct,ci_high_pct
+LS,P10,total,-11.9153,-13.0525,-10.7953
+LS,P10,response,-4.32749,-5.44459,-3.22722
+LS,P10,strain limit,-9.22687,-10.2939,-8.04987
+LS,P10,interaction,1.6391,0.488723,2.83736
+LS,P50,total,-12.7323,-13.6001,-11.6534
+LS,P50,response,-5.22226,-6.05321,-4.30154
+LS,P50,strain limit,-10.022,-10.8923,-8.8996
+LS,P50,interaction,2.512,1.46679,3.41918
+CP,P10,total,-16.3877,-17.5279,-15.2152
+CP,P10,response,-9.07507,-10.4007,-7.72522
+CP,P10,strain limit,-8.64621,-9.75275,-7.62576
+CP,P10,interaction,1.33358,-0.0795127,2.88701
+CP,P50,total,-16.2961,-17.3071,-15.158
+CP,P50,response,-8.29622,-9.2914,-7.17072
+CP,P50,strain limit,-9.35977,-10.2086,-8.20723
+CP,P50,interaction,1.35987,0.0173128,2.35995

@@ -1,0 +1,17 @@
+stirrup_spacing_mm,cover_mm,stiffness,model_ratio,test_ratio
+60,15,effective,1,1
+100,15,effective,0.654712,0.785714
+130,15,effective,0.538783,0.714286
+190,15,effective,0.418848,0.607143
+60,25,gross,1,1
+100,25,gross,0.627997,0.785714
+130,25,gross,0.460364,0.714286
+190,25,gross,0.30009,0.607143
+60,25,effective,1,1
+100,25,effective,0.667524,0.785714
+130,25,effective,0.520342,0.714286
+190,25,effective,0.380363,0.607143
+60,35,effective,1,1
+100,35,effective,0.601104,0.785714
+130,35,effective,0.455642,0.714286
+190,35,effective,0.336716,0.607143
